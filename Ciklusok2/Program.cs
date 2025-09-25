@@ -118,11 +118,26 @@ namespace Ciklusok2
                 Console.WriteLine($"{i}-esből: {szamolas[i]} darab");
             }
             //6.feladat
+            Console.Write("Adj meg egy számot (1–10): ");
+            int n = int.Parse(Console.ReadLine());
 
+            for (int i = 1; i <= 10; i++)
+            {
+                int eredmeny = n * i;
+                if (eredmeny % 3 == 0)
+                {
+                    Console.WriteLine($"{n} x {i} = {eredmeny}");
+                }
+                //7.feladat
+            }
         }
-        }
-
-
     }
+}
+
+        
+        
+
+
+    
 
 
