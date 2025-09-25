@@ -141,7 +141,28 @@ namespace Ciklusok2
                     Console.WriteLine($"{l}: {tipus}");
                 }
                 //8.feladat
+                while (true)
+                {
+                    Console.Write("Add meg a jelszót: ");
+                    string jelszo1 = Console.ReadLine();
+                    Console.Write("Ismételd meg a jelszót: ");
+                    string jelszo2 = Console.ReadLine();
 
+                    if (jelszo1 == jelszo2)
+                    {
+                        Console.Write("Adj meg egy szöveget: ");
+                        string szoveg = Console.ReadLine();
+                        char[] tomb = szoveg.ToCharArray();
+                        Array.Reverse(tomb);
+                        Console.WriteLine("Visszafelé: " + new string(tomb));
+                        break;
+                    }
+                    else
+                    {
+                        Console.WriteLine("A jelszavak nem egyeznek, próbáld újra!");
+                    }
+                    //9.feladat
+                }
             }
         }
     }
