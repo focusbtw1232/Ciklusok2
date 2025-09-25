@@ -68,6 +68,16 @@ namespace Ciklusok2
             Console.WriteLine($"Összesen: {paros.Count}");
             Console.WriteLine("Páratlan számok: " + string.Join(", ", paratlan));
             Console.WriteLine($"Összesen: {paratlan.Count}");
+            //4.feladat
+            int hosszabbak = 0;
+            while (true)
+            {
+                Console.Write("Adj meg egy szót (vége = kilépés): ");
+                string szo = Console.ReadLine();
+                if (szo == "vége") break;
+                if (szo.Length > 5) hosszabbak++;
+            }
+            Console.WriteLine($"{hosszabbak} darab 5 karakternél hosszabb szót adtál meg.");
         }
         }
 
