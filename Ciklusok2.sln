@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.34902.97
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ciklusok2", "Ciklusok2\Ciklusok2.csproj", "{7BC62C4F-4AA8-4B9A-9F09-D4FD80289A92}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7BC62C4F-4AA8-4B9A-9F09-D4FD80289A92}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7BC62C4F-4AA8-4B9A-9F09-D4FD80289A92}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7BC62C4F-4AA8-4B9A-9F09-D4FD80289A92}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7BC62C4F-4AA8-4B9A-9F09-D4FD80289A92}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ACAB909B-1324-40B6-8FBA-5AAB58E0118C}
+	EndGlobalSection
+EndGlobal
