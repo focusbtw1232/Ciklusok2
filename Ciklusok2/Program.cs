@@ -162,6 +162,27 @@ namespace Ciklusok2
                         Console.WriteLine("A jelszavak nem egyeznek, próbáld újra!");
                     }
                     //9.feladat
+                    Console.Write("Adj meg egy számot: ");
+                    int hatar = int.Parse(Console.ReadLine());
+                    int primDB = 0;
+
+                    for (int szam = 2; szam <= hatar; szam++)
+                    {
+                        bool prim = true;
+                        for (int f = 2; f < szam; f++)
+                        {
+                            if (szam % f == 0)
+                            {
+                                prim = false;
+                                break;
+                            }
+                        }
+                        if (prim) primDB++;
+                    }
+
+                    Console.WriteLine($"1 és {hatar} között {primDB} prímszám van.");
+                    //10.feladat
+
                 }
             }
         }
