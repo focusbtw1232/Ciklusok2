@@ -78,6 +78,43 @@ namespace Ciklusok2
                 if (szo.Length > 5) hosszabbak++;
             }
             Console.WriteLine($"{hosszabbak} darab 5 karakternél hosszabb szót adtál meg.");
+            //5.feladat
+            List<int> jegyek = new List<int>();
+
+            while (true)
+            {
+                Console.Write("Adj meg egy osztályzatot (1-5): ");
+                int n = int.Parse(Console.ReadLine());
+
+                if (n == -1)
+                    break;
+
+                if (n >= 1 && n <= 5)
+                {
+                    jegyek.Add(n);
+                }
+                else
+                {
+                    Console.WriteLine("Csak 1 és 5 közötti osztályzat adható meg!");
+                }
+            }
+
+            if (jegyek.Count > 0)
+            {
+                double atlag = jegyek.Average();
+                Console.WriteLine($"\nÁtlag: {Math.Round(atlag)}"); 
+
+                for (int i = 1; i <= 5; i++)
+                {
+                    int db = jegyek.Count(x => x == i);
+                    Console.WriteLine($"{i}-es: {db} db");
+                }
+            }
+            else
+            {
+                Console.WriteLine("Nem adtál meg osztályzatot.");
+            }
+
         }
         }
 
