@@ -10,6 +10,53 @@ namespace Ciklusok2
     {
         static void Main(string[] args)
         {
+            //1.feladat
+            Console.WriteLine("Kérlek adj meg egy számot: ");
+            int szam1 = int.Parse(Console.ReadLine());
+            Console.WriteLine("Kérlek adj meg egy számot: ");
+            int szam2 = int.Parse(Console.ReadLine());
+            int szam3 = 0;
+            if (szam1 > szam2)
+            {
+                szam3 = (szam1 - szam2) - 1;
+                Console.WriteLine($"A két szám között {szam3} szám van");
+            }
+            else if (szam1 < szam2)
+            {
+                szam3 = (szam2 - szam1) - 1;
+                Console.WriteLine($"A két szám között {szam3} szám van");
+            }
+            else
+            {
+                Console.WriteLine("A két szám egyenlő");
+            }
+            //2.feladat
+                List<int> szamok = new List<int>();
+                while (true)
+                {
+                    Console.Write("Adj meg egy számot (0 = kilépés): ");
+                    int n = int.Parse(Console.ReadLine());
+                    if (n == 0) break;
+                    szamok.Add(n);
+                }
+
+                if (szamok.Count > 0)
+                {
+                    var legtobb = szamok
+                        .GroupBy(x => x)
+                        .OrderByDescending(g => g.Count())
+                        .First();
+                    Console.WriteLine($"A legtöbbször megadott szám: {legtobb.Key}, ennyiszer: {legtobb.Count()}");
+                }
+                else
+                {
+                    Console.WriteLine("Nem adtál meg számot.");
+                }
+                //3.feladat
+            }
         }
+
+
     }
-}
+
+
