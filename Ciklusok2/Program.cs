@@ -34,10 +34,10 @@ namespace Ciklusok2
                 List<int> szamok = new List<int>();
                 while (true)
                 {
-                    Console.Write("Adj meg egy számot (0 = kilépés): ");
-                    int n = int.Parse(Console.ReadLine());
-                    if (n == 0) break;
-                    szamok.Add(n);
+                    Console.Write("Adj meg egy számot: ");
+                    int nulla = int.Parse(Console.ReadLine());
+                    if (nulla == 0) break;
+                    szamok.Add(nulla);
                 }
 
                 if (szamok.Count > 0)
@@ -52,8 +52,23 @@ namespace Ciklusok2
                 {
                     Console.WriteLine("Nem adtál meg számot.");
                 }
-                //3.feladat
+            //3.feladat
+            List<int> paros = new List<int>();
+            List<int> paratlan = new List<int>();
+
+            for (int i = 0; i < 10; i++)
+            {
+                Console.Write($"{i + 1}. szám: ");
+                int n = int.Parse(Console.ReadLine());
+                if (n % 2 == 0) paros.Add(n);
+                else paratlan.Add(n);
             }
+
+            Console.WriteLine("Páros számok: " + string.Join(", ", paros));
+            Console.WriteLine($"Összesen: {paros.Count}");
+            Console.WriteLine("Páratlan számok: " + string.Join(", ", paratlan));
+            Console.WriteLine($"Összesen: {paratlan.Count}");
+        }
         }
 
 
