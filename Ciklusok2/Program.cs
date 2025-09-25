@@ -119,16 +119,29 @@ namespace Ciklusok2
             }
             //6.feladat
             Console.Write("Adj meg egy számot (1–10): ");
-            int n = int.Parse(Console.ReadLine());
+            int m = int.Parse(Console.ReadLine());
 
             for (int i = 1; i <= 10; i++)
             {
-                int eredmeny = n * i;
+                int eredmeny = m * i;
                 if (eredmeny % 3 == 0)
                 {
-                    Console.WriteLine($"{n} x {i} = {eredmeny}");
+                    Console.WriteLine($"{m} x {i} = {eredmeny}");
                 }
                 //7.feladat
+                for (int k = 0; k < 10; k++)
+                {
+                    Console.Write($"{k + 1}. szám: ");
+                    int l = int.Parse(Console.ReadLine());
+
+                    string tipus = (l >= 0 ? "pozitív" : "negatív");
+                    tipus += l % 2 == 0 ? ", páros" : ", páratlan";
+                    tipus += l % 3 == 0 ? ", osztható 3-mal" : ", nem osztható 3-mal";
+
+                    Console.WriteLine($"{l}: {tipus}");
+                }
+                //8.feladat
+
             }
         }
     }
