@@ -182,7 +182,40 @@ namespace Ciklusok2
 
                     Console.WriteLine($"1 és {hatar} között {primDB} prímszám van.");
                     //10.feladat
+                    string[] lehetosegek = { "kő", "papír", "olló" };
+                    int jatekosNyert = 0, gepNyert = 0;
+                    Random rnd = new Random();
 
+                    for (int kor = 1; kor <= 5; kor++)
+                    {
+                        Console.Write("Válassz (kő/papír/olló): ");
+                        string o = Console.ReadLine();
+                        string g = lehetosegek[rnd.Next(3)];
+                        Console.WriteLine($"Gép választása: {g}");
+
+                        if (o == g)
+                        {
+                            Console.WriteLine("Döntetlen.");
+                        }
+                        else if (
+                          (o == "kő" && g == "olló") ||
+                          (o == "papír" && g == "kő") ||
+                          (o == "olló" && g == "papír"))
+                        {
+                            Console.WriteLine("Nyertél!");
+                            jatekosNyert++;
+                        }
+                        else
+                        {
+                            Console.WriteLine("A gép nyert.");
+                            gepNyert++;
+                        }
+                    }
+
+                    Console.WriteLine($"Eredmény: Te {jatekosNyert}, Gép {gepNyert}");
+                    if (jatekosNyert > gepNyert) Console.WriteLine("Te nyertél összességében! ");
+                    else if (gepNyert > jatekosNyert) Console.WriteLine("A gép nyert. ");
+                    else Console.WriteLine("Döntetlen lett!");
                 }
             }
         }
