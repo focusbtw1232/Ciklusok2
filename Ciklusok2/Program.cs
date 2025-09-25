@@ -79,41 +79,45 @@ namespace Ciklusok2
             }
             Console.WriteLine($"{hosszabbak} darab 5 karakternél hosszabb szót adtál meg.");
             //5.feladat
-            List<int> jegyek = new List<int>();
+            int[] szamolas = new int[6];
+            int osszeg = 0;
+            int darab = 0;
+            int jegy;
+
+            Console.WriteLine("Adj meg osztályzatokat (1-5), -1 a befejezés:");
 
             while (true)
             {
-                Console.Write("Adj meg egy osztályzatot (1-5): ");
-                int n = int.Parse(Console.ReadLine());
+                jegy = int.Parse(Console.ReadLine());
 
-                if (n == -1)
+                if (jegy == -1)
                     break;
 
-                if (n >= 1 && n <= 5)
+                if (jegy < 1 || jegy > 5)
                 {
-                    jegyek.Add(n);
+                    Console.WriteLine("Érvénytelen osztályzat! Adj meg 1 és 5 közötti számot.");
+                    continue;
                 }
-                else
-                {
-                    Console.WriteLine("Csak 1 és 5 közötti osztályzat adható meg!");
-                }
+
+                szamolas[jegy]++;
+                osszeg += jegy;
+                darab++;
             }
 
-            if (jegyek.Count > 0)
-            {
-                double atlag = jegyek.Average();
-                Console.WriteLine($"\nÁtlag: {Math.Round(atlag)}"); 
-
-                for (int i = 1; i <= 5; i++)
-                {
-                    int db = jegyek.Count(x => x == i);
-                    Console.WriteLine($"{i}-es: {db} db");
-                }
-            }
-            else
+            if (darab == 0)
             {
                 Console.WriteLine("Nem adtál meg osztályzatot.");
+                return;
             }
+
+            double atlag = (double)osszeg / darab;
+
+            Console.WriteLine($"\nÁtlag: {atlag:F2}");
+            for (int i = 1; i <= 5; i++)
+            {
+                Console.WriteLine($"{i}-esből: {szamolas[i]} darab");
+            }
+            //6.feladat
 
         }
         }
